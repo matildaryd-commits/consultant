@@ -3,11 +3,14 @@
   "outputDirectory": "out",
   "redirects": [
     { "source": "/sv", "destination": "/", "permanent": true },
-    { "source": "/sv/:path*", "destination": "/", "permanent": true },
+    { "source": "/sv/(.*)", "destination": "/", "permanent": true },
     { "source": "/en", "destination": "/", "permanent": true },
-    { "source": "/en/:path*", "destination": "/", "permanent": true },
-    { "source": "/fragor/:path*", "destination": "/", "permanent": true },
-    { "source": "/om/:path*", "destination": "/", "permanent": true },
-    { "source": "/kontakt/:path*", "destination": "/", "permanent": true }
+    { "source": "/en/(.*)", "destination": "/", "permanent": true },
+    { "source": "/fragor", "destination": "/", "permanent": true },
+    { "source": "/fragor/(.*)", "destination": "/", "permanent": true },
+    { "source": "/om", "destination": "/", "permanent": true },
+    { "source": "/om/(.*)", "destination": "/", "permanent": true },
+    { "source": "/kontakt", "destination": "/", "permanent": true },
+    { "source": "/kontakt/(.*)", "destination": "/", "permanent": true }
   ]
 }
