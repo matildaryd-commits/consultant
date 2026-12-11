@@ -102,7 +102,7 @@ export const entries = [
     publisher: 'Odyssey',
     date: '2026-11-18',
     url: 'https://odysseysignal.com/insights/perspectives/brand-tracking-best-practices-2027',
-    image: 'https://cdn.sanity.io/images/l0sriie4/production/b4d2eb718aad0de533e7d9bbea87e42c43745779-3840x2560.jpg?w=320&h=180&fit=crop&auto=format',
+    image: 'https://cdn.sanity.io/images/l0sriie4/production/b4d2eb718aad0de533e7d9bbea87e42c43745779-3840x2560.jpg?rect=1280,520,2560,1440&w=320&h=180&auto=format',
     showDetails: false,
   },
   {
@@ -112,7 +112,7 @@ export const entries = [
     publisher: 'Odyssey',
     date: '2026-10-08',
     url: 'https://odysseysignal.com/insights/perspectives/brand-and-media-measurement-silos',
-    image: 'https://cdn.sanity.io/images/l0sriie4/production/1d2150dde9c3038c42288626e8e8cb6fff790b6b-2400x1800.png?w=320&h=180&fit=crop&auto=format',
+    image: 'https://cdn.sanity.io/images/l0sriie4/production/1d2150dde9c3038c42288626e8e8cb6fff790b6b-2400x1800.png?rect=400,430,2000,1125&w=320&h=180&auto=format',
     showDetails: false,
   },
   {
@@ -122,7 +122,7 @@ export const entries = [
     publisher: 'Precis Digital',
     date: '2020-06',
     url: 'https://www.precis.com/blog/why-your-main-goal-should-not-be-to-build-a-unified-customer-journey-part-1',
-    image: 'https://cdn.prod.website-files.com/67efbf3a632af9fc17eea637/680b6f7e8c5b79c60a54bae2_PD-blog-series_1-CONTENT_1.jpeg',
+    image: '/precis-unified-journey.jpg',
     showDetails: false,
   },
 
