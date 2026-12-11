@@ -128,6 +128,16 @@ export const entries = [
 
   // Harness racing
   {
+    title: 'Tänk om travet redan har det som andra branscher letar efter?',
+    category: 'Harness racing',
+    type: 'Speaking',
+    publisher: 'Travtränarnas Riksförbund',
+    label: 'Nov 26',
+    date: '2026-11',
+    url: 'https://www.youtube.com/watch?v=FuGZYtuZT2g',
+    image: 'https://img.youtube.com/vi/FuGZYtuZT2g/mqdefault.jpg',
+  },
+  {
     title: 'Travsporten har hittat pengarna – nu gäller det bara att hitta ägarna',
     category: 'Harness racing',
     type: 'Writing',
