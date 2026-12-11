@@ -11,7 +11,7 @@ export const site = {
   url: 'https://www.matildarydow.com',
   title: 'Matilda Rydow',
   description:
-    'CCO (fractional) at Odyssey, formerly CEO in Stockholm and Group COO at Precis. Podcasts, talks and writing on marketing, measurement and harness racing.',
+    'CCO (fractional) at Odyssey, formerly CEO in Stockholm and Group COO at Precis. Podcasts, talks and writing on marketing, measurement and trotting.',
   location: 'Stockholm, Sweden',
   linkedin: 'https://www.linkedin.com/in/matilda-rydow-13057161/',
   // Add an address here to show "Email" in the footer. Left empty, it is hidden.
@@ -31,19 +31,19 @@ export const intro = {
     "Before Odyssey, I spent several years at [Precis](https://www.precisdigital.com/), one of Europe's largest marketing agencies, where I was CEO in Stockholm and Group COO. During my time there, I founded [Alvie](https://www.alvie.io/), a marketing intelligence platform developed within Precis.",
     'I also co-founded [Wilgot.ai](https://www.wilgot.ai/), a company in agentic commerce. Earlier in my career, I led digital transformation and martech at Ving/Thomas Cook.',
     "I've spent most of my career building and scaling businesses in marketing, data and technology. Along the way I've become quite nerdy about martech, media measurement and brand tracking. I'm just as interested in the organisational side, like how marketing teams should be set up and work when AI becomes part of the team.",
-    "On a personal note, I'm an ex-footballer and a harness racing enthusiast. I've followed the sport since I was a child, and today I'm also an owner and write columns about the business of racing and where it's heading.",
+    "On a personal note, I'm an ex-footballer and a trotting enthusiast. I've followed the sport since I was a child, and today I'm also an owner and write columns about the business of racing and where it's heading.",
   ],
 }
 
 // The subject areas, in page order. `text` is optional.
 export const categories = [
   { id: 'business', title: 'Business & technology' },
-  { id: 'racing', title: 'Harness racing' },
+  { id: 'racing', title: 'Trotting' },
 ]
 
 // Fields
 //   title         Title as published (keep Swedish titles in Swedish)
-//   category      'Business & technology' | 'Harness racing'
+//   category      'Business & technology' | 'Trotting'
 //   type          'Writing' | 'Research' | 'Speaking' | 'Podcast' | 'Media'
 //   publisher     Publication, organiser or podcast name
 //   label         Optional. Shown between publisher and date
@@ -126,10 +126,10 @@ export const entries = [
     showDetails: false,
   },
 
-  // Harness racing
+  // Trotting
   {
     title: 'Tänk om travet redan har det som andra branscher letar efter?',
-    category: 'Harness racing',
+    category: 'Trotting',
     type: 'Speaking',
     publisher: 'Travtränarnas Riksförbund',
     label: 'Nov 26',
@@ -139,18 +139,20 @@ export const entries = [
   },
   {
     title: 'Travsporten har hittat pengarna – nu gäller det bara att hitta ägarna',
-    category: 'Harness racing',
+    category: 'Trotting',
     type: 'Writing',
     publisher: 'Travronden',
     date: '2026-10',
     url: 'https://www.travronden.se/asikter/insandare/travsporten-har-hittat-pengarna-nu-galler-det-bara-att-hitta-agarna',
+    image: '/travronden-pengarna.jpg',
   },
   {
     title: 'ST:s nya hästägarportal blottar travets verkliga problem',
-    category: 'Harness racing',
+    category: 'Trotting',
     type: 'Writing',
     publisher: 'Travronden',
     date: '2026-05-28',
     url: 'https://www.travronden.se/asikter/debatt/sts-nya-hastagarportal-blottar-travets-verkliga-problem',
+    image: '/travronden-hastagarportal.jpg',
   },
 ]
